@@ -1,0 +1,33 @@
+produto_id,produto,categoria,preco_base,quantidade_stock
+prod_001,Smartphone Samsung,Informática,47.85,75
+prod_002,iPhone Apple,Games,221.08,31
+prod_003,Notebook Dell,Informática,542.08,13
+prod_004,Tablet Samsung,Celulares e Smartphones,107.88,64
+prod_005,Smart TV LG,Celulares e Smartphones,516.52,144
+prod_006,Monitor Samsung,Fotografia,218.66,76
+prod_007,Teclado Multilaser,Celulares e Smartphones,689.19,45
+prod_008,Mouse Logitech,Fotografia,323.37,44
+prod_009,Fone JBL,Games,862.59,91
+prod_010,Caixa de Som JBL,Informática,107.05,29
+prod_011,Câmera Canon,Áudio e Som,766.7,72
+prod_012,Impressora HP,Celulares e Smartphones,663.78,142
+prod_013,HD Externo Seagate,Informática,876.49,101
+prod_014,Pendrive SanDisk,Informática,508.47,97
+prod_015,Carregador Xiaomi,Games,641.79,16
+prod_016,Cabo HDMI,Games,701.65,25
+prod_017,Roteador TP-Link,Games,783.3,102
+prod_018,Webcam Logitech,Casa e Decoração,422.27,98
+prod_019,Microfone Shure,Eletrônicos,349.53,58
+prod_020,Power Bank,Casa e Decoração,639.38,23
+prod_021,Smartwatch Apple,Eletrônicos,492.83,67
+prod_022,Kindle Amazon,Eletrônicos,430.01,74
+prod_023,Echo Dot Amazon,Games,624.34,19
+prod_024,Chromecast Google,Games,744.25,85
+prod_025,PlayStation Sony,Fotografia,260.0,59
+prod_026,Xbox Microsoft,Áudio e Som,211.83,132
+prod_027,Nintendo Switch,Fotografia,799.2,122
+prod_028,Controle Gamer,Eletrônicos,257.5,68
+prod_029,Cadeira Gamer,Casa e Decoração,678.88,114
+prod_030,Mesa Gamer,Fotografia,342.37,40
+prod_031,Mousepad Gamer,Acessórios,105.44,17
+prod_032,Headset Gamer,Informática,159.57,45

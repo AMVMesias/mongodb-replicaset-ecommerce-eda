@@ -1,0 +1,40 @@
+version: '3.8'
+services:
+  mongo-primary:
+    image: mongo:7.0
+    container_name: mongo-primary
+    ports:
+      - "27020:27017"
+    volumes:
+      - ./init-replica.js:/docker-entrypoint-initdb.d/init-replica.js:ro
+    environment:
+      MONGO_INITDB_DATABASE: admin
+    command: mongod --replSet rs0 --bind_ip_all
+    networks:
+      - mongo-network
+
+  mongo-secondary1:
+    image: mongo:7.0
+    container_name: mongo-secondary1
+    ports:
+      - "27021:27017"
+    command: mongod --replSet rs0 --bind_ip_all
+    networks:
+      - mongo-network
+    depends_on:
+      - mongo-primary
+
+  mongo-secondary2:
+    image: mongo:7.0
+    container_name: mongo-secondary2
+    ports:
+      - "27022:27017"
+    command: mongod --replSet rs0 --bind_ip_all
+    networks:
+      - mongo-network
+    depends_on:
+      - mongo-primary
+
+networks:
+  mongo-network:
+    driver: bridge
